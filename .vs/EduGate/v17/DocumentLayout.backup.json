@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\Core\\EduGate\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{95C73587-9E6B-48B8-B184-65CBCDAB4894}|EduGate\\EduGate.csproj|h:\\core\\edugate\\edugate\\views\\authentication\\adminlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{95C73587-9E6B-48B8-B184-65CBCDAB4894}|EduGate\\EduGate.csproj|solutionrelative:edugate\\views\\authentication\\adminlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95C73587-9E6B-48B8-B184-65CBCDAB4894}|EduGate\\EduGate.csproj|h:\\core\\edugate\\edugate\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{95C73587-9E6B-48B8-B184-65CBCDAB4894}|EduGate\\EduGate.csproj|solutionrelative:edugate\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95C73587-9E6B-48B8-B184-65CBCDAB4894}|EduGate\\EduGate.csproj|h:\\core\\edugate\\edugate\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95C73587-9E6B-48B8-B184-65CBCDAB4894}|EduGate\\EduGate.csproj|solutionrelative:edugate\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95C73587-9E6B-48B8-B184-65CBCDAB4894}|EduGate\\EduGate.csproj|h:\\core\\edugate\\edugate\\views\\dashboard\\admindash.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{95C73587-9E6B-48B8-B184-65CBCDAB4894}|EduGate\\EduGate.csproj|solutionrelative:edugate\\views\\dashboard\\admindash.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95C73587-9E6B-48B8-B184-65CBCDAB4894}|EduGate\\EduGate.csproj|h:\\core\\edugate\\edugate\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95C73587-9E6B-48B8-B184-65CBCDAB4894}|EduGate\\EduGate.csproj|solutionrelative:edugate\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "H:\\Core\\EduGate\\EduGate\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "EduGate\\Controllers\\DashboardController.cs",
+              "ToolTip": "H:\\Core\\EduGate\\EduGate\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "EduGate\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T21:43:27.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminDash.cshtml",
+              "DocumentMoniker": "H:\\Core\\EduGate\\EduGate\\Views\\Dashboard\\AdminDash.cshtml",
+              "RelativeDocumentMoniker": "EduGate\\Views\\Dashboard\\AdminDash.cshtml",
+              "ToolTip": "H:\\Core\\EduGate\\EduGate\\Views\\Dashboard\\AdminDash.cshtml",
+              "RelativeToolTip": "EduGate\\Views\\Dashboard\\AdminDash.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T21:41:57.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthenticationController.cs",
+              "DocumentMoniker": "H:\\Core\\EduGate\\EduGate\\Controllers\\AuthenticationController.cs",
+              "RelativeDocumentMoniker": "EduGate\\Controllers\\AuthenticationController.cs",
+              "ToolTip": "H:\\Core\\EduGate\\EduGate\\Controllers\\AuthenticationController.cs",
+              "RelativeToolTip": "EduGate\\Controllers\\AuthenticationController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T21:31:51.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminLogIn.cshtml",
+              "DocumentMoniker": "H:\\Core\\EduGate\\EduGate\\Views\\Authentication\\AdminLogIn.cshtml",
+              "RelativeDocumentMoniker": "EduGate\\Views\\Authentication\\AdminLogIn.cshtml",
+              "ToolTip": "H:\\Core\\EduGate\\EduGate\\Views\\Authentication\\AdminLogIn.cshtml*",
+              "RelativeToolTip": "EduGate\\Views\\Authentication\\AdminLogIn.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T21:25:03.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "H:\\Core\\EduGate\\EduGate\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "EduGate\\Views\\Home\\Index.cshtml",
+              "ToolTip": "H:\\Core\\EduGate\\EduGate\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "EduGate\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T20:48:56.097Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
